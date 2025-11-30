@@ -1,0 +1,670 @@
+@font-face{
+	font-family:Skatenow;
+	src:url("fuentes/Skatenow FREE.ttf");
+}
+
+@font-face{
+	font-family:Skater Squad Personal Use Only;
+	src:url("fuentes/Skater Squad PersonalUseOnly.ttf");
+}
+
+@font-face{
+	font-family:Akira Expanded;
+	src:url("fuentes/Akira Expanded Demo.otf");
+}
+
+@font-face{
+	font-family:Styleturn DEMO;
+	src:url("fuentes/Styleturn-DEMO.otf");
+}
+
+@font-face{
+	font-family:SkateBoard Unlimited;
+	src:url("fuentes/Skate Board Unlimited.ttf");
+}
+
+@font-face{
+	font-family:Stretch Pro;
+	src:url("fuentes/StretchPro.otf");
+}
+
+@font-face{
+	font-family:MADE Outer Sans Alt;
+	src:url("fuentes/MADE Outer Sans Alt Bold PERSONAL USE.otf");
+}
+
+@font-face{
+	font-family:Streets Of Valhalla;
+	src:url("fuentes/Streets Of Valhalla.otf");
+}
+
+body{
+	margin:0;
+	background-image: url(imagenes/fondopapel.jpg);
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+	background-color: #f2f2f2;
+}
+
+header{
+	height:auto;
+	width:100%;
+	background-color:#212121;
+	display:flex;
+	/*alineación de los hijos: .logo ; nav*/
+	justify-content: space-evenly;
+	align-items: center;
+	box-shadow:0px 5px 10px #595757; 
+	margin-bottom:12px;
+}
+
+.logo{
+	height:auto;
+	width:30%;
+	display:flex;
+	/*alineación del hijo: img*/
+	justify-content: center;
+	align-items: center;
+}
+
+img{/*adaptamos al img a div*/
+	height:auto;
+	width:50%;
+}
+
+nav{
+	height:auto;
+	width:70%;
+	display:flex;
+	/*alineación de los hijos: links*/
+	justify-content: space-evenly;
+	align-items: center;
+	
+}
+
+.menu:link, .menu:visited{
+	font-family:Streets Of Valhalla;
+	text-decoration:none; /*sin subrayado*/
+	color:white;
+	width:18%;
+	font-size:38px;
+	height:auto;
+	display:flex;
+	letter-spacing:1px;
+	/*alineación horizontal y vertical del texto*/
+	justify-content: center;
+	align-items: center;
+	/*borde del boton*/
+	border-radius:14px;
+	/*propiedad del hover*/
+	transition:background-color 0.7s;/*cuando paso el mouse anima las propiedades del hover*/
+}
+
+.menu:hover{
+	font-family:Skater Squad Personal Use Only;
+	color:#fcfcfc;
+	border-radius:20px;
+	background-color:#D3002F;
+	letter-spacing:1px;
+	height:10%;
+}
+
+main{
+	flex-direction: column;
+	height:auto;
+	width:100%;
+	display:flex;
+	/*alineación de los hijos: .texto ; .foto*/
+	justify-content: space-evenly;
+	align-items: center;
+	margin-bottom:2%;
+}
+
+.caja{
+	display:flex;
+	justify-content: space-around;
+	align-items: center;
+	width:90%;
+	height:auto;
+	margin-bottom:20px;
+}
+
+.cajaim{
+	display:flex;
+	justify-content: space-around;
+	align-items: center;
+	width:90%;
+	height:auto;
+	margin-bottom:20px;
+}
+
+.cajae{
+	display:flex;
+	flex-direction:column;
+	justify-content: space-around;
+	align-items: center;
+	width:90%;
+	height:auto;
+	margin-bottom:20px;
+}
+
+.cajap{
+	display:flex;
+	justify-content: space-around;
+	align-items: center;
+	width:90%;
+	height:auto;
+	margin-bottom:20px;
+}
+
+h1{
+	font-family:Styleturn DEMO;
+	font-weight:bold;
+	font-size:57px;
+	letter-spacing:5px;
+	text-align:center;
+	height:auto;
+	width:100%;
+	margin-top:20px;
+	margin-bottom:0;
+}
+
+.hist{
+	display:flex;
+	flex-direction:column;
+	width: 100%;
+    height: auto;
+    background-image: url("imagenes/historia/historiaf.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+	margin-top:30px;
+}
+
+.ramp{
+	background-image: url("imagenes/historia/hs2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+	background-size: cover;
+	border-radius:30px;
+	color: #e8e8e8;
+    text-shadow: 2px 2px 3px #262626;
+	padding:10px;
+}
+
+.ht{
+	font-family:Stretch Pro;
+	color:#FDFDFD;
+	font-weight:bold;
+	font-size:67px;
+	letter-spacing:16px;
+	text-align:center;
+	height:auto;
+	width:100%;
+	margin-top:20px;
+	margin-bottom:0;
+}
+
+.hst {
+	font-family:Akira Expanded;
+	display:flex;
+	justify-content: center;
+	color:#FDFDFD;
+	letter-spacing:1px;
+	font-size:25px;
+	text-align:left;
+	height:auto;
+	width:100vw;
+	margin-bottom:8px;
+	margin-top:0;
+}
+
+h2 {
+	font-family:Akira Expanded;
+	display:flex;
+	font-size:30px;
+	line-height:0.9;
+	text-align:left;
+	height:auto;
+	width:100%;
+	margin-bottom:8px;
+}
+
+.arm {
+	font-family:Akira Expanded;
+	display:flex;
+	font-size:30px;
+	line-height:0.9;
+	text-align:left;
+	justify-content: center;
+	height:auto;
+	width:100%;
+	margin-bottom:8px;
+}
+
+.subt{
+	display:flex;
+	justify-content:flex-start;
+}
+
+h3 {
+	font-family:SkateBoard Unlimited;
+	letter-spacing:5px;
+	font-size:37px;
+	height:auto;
+	width:100%;
+	
+}
+
+h4{
+	font-family:MADE Outer Sans Alt;
+	font-size:60px;
+	margin-top:0;
+	margin-bottom:5px;
+	line-height:0.8;
+}
+
+h5{
+	font-family:Akira Expanded;
+	font-size:40px;
+	margin-top:0;
+	margin-bottom:5px;
+	line-height:0.8;
+}
+
+p {
+	line-height:1.5;
+	margin:0;
+	margin-bottom:10px;
+}
+
+ol{
+	margin-top:10px;
+}
+
+.texto{
+	height:auto;
+	width:55%;
+	display:flex;
+	/*alineación h1, parrafo*/
+	flex-wrap: wrap;
+	align-content:center;
+	align-items:center;
+	/*parrafo*/
+	font-family:Trebuchet MS;
+	font-size:20px;
+	font-weight:bold;
+	text-align:justify;
+	line-height:23px;
+	margin-left:1%;
+	margin-right:1%;
+	margin-top:0;
+}
+
+.texto2{
+	height:auto;
+	width:100%;
+	display:flex;
+	/*alineación h1, parrafo*/
+	flex-wrap: wrap;
+	align-content:center;
+	align-items:center;
+	/*parrafo*/
+	font-family:Trebuchet MS;
+	font-size:20px;
+	font-weight:bold;
+	text-align:justify;
+	line-height:23px;
+	margin-left:1%;
+	margin-right:1%;
+	margin-top:0;
+}
+
+.medio{
+	display:flex;
+	height:auto;
+	align-items: center;
+}
+
+.medio3{
+	display:flex;
+	height:auto;
+	align-items: center;
+}
+
+.medio2{
+	display:flex;
+	flex-direction: column;
+	height:auto;
+	align-items: center;
+}
+
+.foto{
+	display:flex;
+	flex-direction:column;
+	border-radius:40px;
+	width: 65%;
+    height: 5%;
+	
+}
+
+.fotoim{
+	display:flex;
+	border-radius:40px;
+	width: 63%;
+    height: 900px;
+	background-image: url("imagenes/IMPACT.jpg"); 
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.fotosp{
+	display:flex;
+	flex-direction:row;
+	flex-wrap:wrap;
+	border-radius:40px;
+	width: 50%;
+    height: auto;
+	
+}
+
+.foto2{
+	display:flex;
+	border-radius:40px;
+	width: 100%;
+    height: 400px;
+	margin:0;
+	margin-bottom:20px;
+	
+}
+
+.fotop{
+	display:flex;
+	border-radius:40px;
+	width: 65%;
+    height: 5%;
+	
+}
+
+.imagen{
+	width:100%;
+	height:auto;
+	border-radius:35px;
+}
+
+.imagensp{
+	width:45%;
+	height:auto;
+	border-radius:35px;
+	padding:5px;
+}
+
+.partes{
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+}
+
+footer{
+	height:auto;
+	width:100%;
+	background-color:#C00808;
+	display:flex;
+	/*alineación de los hijos: .contacto ; .social*/
+	justify-content: space-around;
+	align-items: center;
+}
+
+.logo2{
+	height:auto;
+	width:30%;
+	display:flex;
+	/*alineación del hijo: img*/
+	justify-content: center;
+	align-items: center;
+}
+
+.log{
+	height:auto;
+	width:100%;
+	display:flex;
+	/*alineación del hijo: img*/
+	justify-content: center;
+	align-items: center;
+}
+
+.contacto{
+	height:auto;
+	width:30%;
+	line-height:1px;
+	display:flex;
+	flex-wrap: wrap;
+	align-content:center;
+	align-items:center;
+	/*texto*/
+	font-family:Verdana;
+	font-size: 15px;
+	font-weight:Semi-bold;
+	text-align:justify;
+	line-height:19px;
+	margin-left:1%;
+	margin-right:1%;
+	margin-top:0;
+}
+
+.social{
+	height:auto;
+	width:30%;
+	display:flex;
+	justify-content: space-evenly;
+	align-items: center
+}
+
+.soc{
+	height:auto;
+	width:50%;
+	display:flex;
+	justify-content: space-evenly;
+	align-items: center
+}
+
+/*MediaQueries*/
+
+@media screen and (max-width:800px) /*Si el ancho de la pantalla es hasta 800px hago esto*/
+{
+	.logo{
+		width:100%;
+		height:auto;
+	}
+	
+	.logo2{
+		width:100%;
+		height:auto;
+	}
+	
+	header{
+		width:100 vh;
+		height:auto;
+		flex-direction:column;
+		align-items:center;
+	}
+	
+	nav{
+		flex-direction:column;
+		align-items:center;
+		font-size:25px;
+	}
+	
+	.menu:hover{
+		font-size:25px;
+	}
+	
+	.menu:link{
+		width:100%;
+		height:auto;
+		padding:1%;
+		margin-bottom:10px;
+	}
+	
+	main{
+		flex-direction:column;
+		align-items:center;
+	}
+	
+	.caja{
+		flex-direction:column-reverse;
+	}
+	
+	.cajaim{
+		flex-direction:column-reverse;
+		border-radius:40px;
+		padding:10px;
+		background-image: url("imagenes/IMPACT.jpg"); 
+        background-size: cover; 
+        background-repeat: no-repeat;
+        background-position: center;
+	}
+	
+	.cajap{
+		flex-direction:column;
+	}
+	
+	.medio{
+		flex-direction:column-reverse;
+		align-items: center;
+	}
+	
+	.medio2{
+		flex-direction:column;
+		align-items: center;
+	}
+	
+	.medio3{
+		flex-direction: column;
+	}
+	
+	.foto{
+		width:90%;
+		margin:0;
+		margin-bottom:5px;
+	}
+	
+	.fotop{
+		width:90%;
+		margin:0;
+		margin-bottom:5px; 
+        height: 200px; 
+        background-image: url("imagenes/foto_celular.jpg"); 
+        background-size: cover; 
+        background-repeat: no-repeat;
+        background-position: center;
+	}
+	
+	.fotoim{
+		background-image:none;
+		height:auto;
+	}
+	
+	.foto2{
+		height:auto;
+		width:90%;
+	}
+	
+	.fotosp{
+		width:90%;
+	}
+	
+	h1{
+		line-height:45px;
+		font-size:45px;
+	}
+	
+	h2{
+		font-size:20px;
+		letter-spacing:1px;
+	}
+	
+	.arm{
+		font-size:20px;
+	}
+	
+	.hist{
+		background-size:cover;
+	}
+	
+	.ht{
+		font-size:40px;
+	}
+	
+	h4{
+		font-size:30px;
+	}
+	
+	h3{
+		line-height:1;
+	}
+	
+	h5{
+		font-size:30px;
+		color: #e8e8e8;
+        text-shadow: 2px 2px 3px #262626;
+	}
+	
+	.subt{
+		margin-left:20px;
+	}
+	
+	.texto{
+		width:87%;
+		align-items:center;
+	}
+	
+	p{
+		line-height:1.2;
+	}
+	
+	.pim{
+		line-height:1.2;
+		color: #e8e8e8;
+        text-shadow: 2px 2px 3px #262626;
+	}
+	
+	.texto2{
+		width:87%;
+		align-items:center;
+	}
+	
+	ol{
+		margin-left:35px;
+		text-align:left;
+	}
+	
+	iframe{
+		width:90%;
+		height:200px;
+	}
+	
+	footer{
+		flex-direction:column;
+		align-items:center;
+	}
+	
+	.contacto{
+		width:95%;
+		
+	}
+	
+	.social{
+		width:100%;
+		font-weight:bold;
+		font-size:50px;
+		padding:15px;
+	}
+	
+	.soc{
+		display:flex;
+		justify-content: center
+	}
+}
